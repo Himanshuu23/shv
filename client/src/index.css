@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    @apply h-full m-0 font-inter bg-slate-900 text-white;
+  }
+  
+  [data-scroll-container] {
+    @apply min-h-full;
+  }
+}
+
+@layer components {
+  .spidey {
+    @apply w-[140px] h-[140px] fixed z-[9999] pointer-events-none origin-center opacity-0;
+  }
+}
